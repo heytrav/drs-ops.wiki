@@ -3,4 +3,6 @@
 Domain Registration System
 
 ## Overview
-![Implementation overview](https://github.com/heytrav/compose-drs/blob/master/Domain%20Reg%20Diagram.svg)
+
+![Implementation Overview](https://drive.google.com/file/d/0Bwr_9pKMekFrNTJ3WVdTN09jbGM/view?usp=sharing)
+
