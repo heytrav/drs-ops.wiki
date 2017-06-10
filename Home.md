@@ -21,6 +21,11 @@ Domain Registration System
   * Update domain 
     >Change contacts, nameservers, status
 
+## Still TODO
+
+* Implement **poll** services for retrieving updates from registry
+* Implement **transfer domain** functionality in API
+
 ## Overview
 
 
