@@ -26,6 +26,12 @@ Domain Registration System
 * 4 VMs in Catalyst Cloud
 * Docker Swarm
 
+## API
+
+[API Schema](https://150.242.40.210/schema/#/)
+
+
+
 ### EPP integration
 
 | Object Type | Contact  | Domain  | Host |
@@ -37,11 +43,6 @@ Domain Registration System
 | delete   |     |     |     | 
 | renew   |    |    |    | 
 | transfer   |     |      |     | 
-
-## API
-
-[API Schema](https://150.242.40.210/schema/#/)
-
 
 
 ## Registries
