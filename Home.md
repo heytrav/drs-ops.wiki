@@ -2,6 +2,25 @@
 
 Domain Registration System
 
+
+## Progress so far
+* Persistent EPP connection to 3 registries
+  * NZRS
+  * CentralNic
+  * CoCCA
+* API functionality
+  * Login with authentication token (JWT)
+  * Domain availability check
+  * Bulk domain availability check 
+    >check availability of domain in multiple tld endings at once
+  * Create/Update/Delete contact details
+  * Update registry contact info
+  * Create nameserver object at registries
+    >Note: this is not the same as DNS
+  * Register a domain
+  * Update domain 
+    >Change contacts, nameservers, status
+
 ## Overview
 
 
