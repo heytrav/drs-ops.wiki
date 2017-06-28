@@ -5,10 +5,7 @@ Domain Registration System
 This is a prototype for an API-based domain reseller platform.
 
 ## Progress so far
-* Persistent EPP connection to 3 registries
-  * NZRS
-  * CentralNic
-  * CoCCA
+* Persistent EPP connection to multiple registries. 
 * API functionality
   * Login with authentication token (JWT)
   * Domain availability check
@@ -30,11 +27,11 @@ This is a prototype for an API-based domain reseller platform.
 ### Microservices
 
 
-* nodepp
+* [nodepp](https://github.com/heytrav/nodepp)
   * NZRS
   * CentralNic
   * CoCCA
-* API (Django Rest Framework)
+* [Domain Registration API](https://github.com/heytrav/drs-project)
 * Celery (Django)
 * RabbitMQ
 * Memcached
