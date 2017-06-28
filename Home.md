@@ -48,12 +48,11 @@ This is a prototype for an API-based domain reseller platform.
 [API Schema](https://150.242.40.210/schema/#/)
 
 
+### Operations
 
-### EPP integration
-
-| Object Type | Contact  | Domain  | Host |
+| Object Type | Contact  | Domain  | Nameserver |
 |-------------|----------|---------|------|
-| check   |      |  ✅      |
+| availability check   |      |  ✅      |
 | info  |    ✅     | ✅      | ✅     |
 |  create     | ✅       |     ✅      |  ✅    |
 | update   | ✅     | ✅     |  | 
