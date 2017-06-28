@@ -15,6 +15,8 @@ Provide a way to manage domains using tools like `curl`, some scripting language
 * Update domains
 * Transfer domains from other domain resellers
 
+> There are some examples below.
+
 ### What will it *not* do?
 
 * It's not a DNS tool. 
@@ -86,6 +88,10 @@ Provide a way to manage domains using tools like `curl`, some scripting language
 #### Check availability of domain(s)
 
 ![Check Domains](https://github.com/heytrav/compose-drs/blob/master/images/check-domain.gif)
+
+#### Register a domain
+
+![Register domain](https://github.com/heytrav/compose-drs/blob/master/images/register-domain.gif)
 
 ## Still TODO
 
