@@ -4,7 +4,27 @@ Domain Registration System
 
 This is a prototype for an API-based domain reseller platform.
 
+### What's it for?
+
+Provide a way to manage domains using tools like `curl`, some scripting language like Perl or Python, or just as a backend so that someone can wrap `<JS framework of choice here>` around it and build a really nice interface.
+
+### What should it be able to do?
+
+* Check availability of domains
+* Register domains
+* Update domains
+* Transfer domains from other domain resellers
+
+### What will it *not* do?
+
+* It's not a DNS tool. 
+  
+  Some domain providers may require nameserver information, but that is purely for `whois` display. You will still need to use a proper DNS tool for creating `A` or `CNAME` records.
+
+* Probably lots of other things.
+
 ## Progress so far
+
 * Persistent EPP connection to multiple registries. 
 * API functionality
   * Login with authentication token (JWT)
