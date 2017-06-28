@@ -22,10 +22,6 @@ This is a prototype for an API-based domain reseller platform.
   * Update domain 
     >Change contacts, nameservers, status
 
-## Still TODO
-
-See [project backlog](https://github.com/heytrav/compose-drs/projects/1)
-
 ## Overview
 
 
@@ -67,6 +63,11 @@ See [project backlog](https://github.com/heytrav/compose-drs/projects/1)
 | delete   |     |     |     | 
 | renew   |    |    |    | 
 | transfer   |     |      |     | 
+
+
+## Still TODO
+
+See [project backlog](https://github.com/heytrav/compose-drs/projects/1)
 
 
 ## Registries
