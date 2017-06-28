@@ -23,13 +23,12 @@ Domain Registration System
 
 ## Still TODO
 
-* Implement **poll** services for retrieving updates from registry
-* Implement **transfer domain** functionality in API
+See [project backlog](https://github.com/heytrav/compose-drs/projects/1)
 
 ## Overview
 
 
-![Implementation Overview](https://github.com/heytrav/compose-drs/blob/master/images/drs-implementation-2017-06-07.png)
+![Implementation Overview](https://github.com/heytrav/compose-drs/blob/master/images/domain-reg-diagram-2017-06-28.png)
 
 ### Microservices
 
