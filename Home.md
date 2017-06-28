@@ -81,6 +81,12 @@ Provide a way to manage domains using tools like `curl`, some scripting language
 | transfer   |     |      |     | 
 
 
+### Examples
+
+#### Check availability of domain(s)
+
+![Check Domains](https://github.com/heytrav/compose-drs/blob/master/images/check-domain.gif)
+
 ## Still TODO
 
 See [project backlog](https://github.com/heytrav/compose-drs/projects/1)
