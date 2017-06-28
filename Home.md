@@ -2,6 +2,7 @@
 
 Domain Registration System
 
+This is a prototype for an API-based domain reseller platform.
 
 ## Progress so far
 * Persistent EPP connection to 3 registries
