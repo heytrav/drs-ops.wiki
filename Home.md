@@ -6,7 +6,7 @@ This is a prototype for an API-based domain reseller platform.
 
 ### What's it for?
 
-Provide a way to manage domains using tools like `curl`, some scripting language like Perl or Python, or just as a backend so that someone can wrap `<JS framework of choice here>` around it and build a really nice interface.
+Provide a way to manage domains using tools like `curl`, some scripting language like Perl or Python, or just as a backend for a snazzy UI written with `<JS framework of choice here>`.
 
 ### What should it be able to do?
 
@@ -87,9 +87,22 @@ Provide a way to manage domains using tools like `curl`, some scripting language
 
 #### Check availability of domain(s)
 
+Find out whether a domain is free for registration. It is possible to get availability for a specific domain:
+```
+GET /v1/available/<domain.tld>/
+```
+
+If you leave away the `.tld` the API will respond with availability for all supported endings.
+
 ![Check Domains](https://github.com/heytrav/compose-drs/blob/master/images/check-domain.gif)
 
 #### Register a domain
+
+Create a specific domain. The simplest way is just to post the domain you want to register:
+``` 
+POST /v1/domains
+{"domain": "my-domain.tld"}
+```
 
 ![Register domain](https://github.com/heytrav/compose-drs/blob/master/images/register-domain.gif)
 
