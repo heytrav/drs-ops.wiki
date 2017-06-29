@@ -101,10 +101,19 @@ If you leave away the `.tld` the API will respond with availability for all supp
 Create a specific domain. The simplest way is just to post the domain you want to register:
 ``` 
 POST /v1/domains
-{"domain": "my-domain.tld"}
+  {"domain": "my-domain.tld"}
 ```
 
 ![Register domain](https://github.com/heytrav/compose-drs/blob/master/images/register-domain.gif)
+
+
+#### Query domain info
+
+Retrieve information about a domain
+```
+GET /v1/domains/<somedomain.tld>/
+```
+![Register domain](https://github.com/heytrav/compose-drs/blob/master/images/info-domain.gif)
 
 ## Still TODO
 
