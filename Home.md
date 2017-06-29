@@ -49,11 +49,11 @@ Provide a way to manage domains using tools like `curl`, some scripting language
 ### Microservices
 
 
-* [nodepp](https://github.com/heytrav/nodepp)
+* [nodepp](https://github.com/heytrav/nodepp) (Node.js)
   * NZRS
   * CentralNic
   * CoCCA
-* [Domain Registration API](https://github.com/heytrav/drs-project)
+* [Domain Registration API](https://github.com/heytrav/drs-project) (Django)
 * Celery (Django)
 * RabbitMQ
 * Memcached
