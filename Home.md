@@ -15,7 +15,7 @@ Provide a way to manage domains using tools like `curl`, some scripting language
 * Update domains
 * Transfer domains from other domain resellers
 
-> There are some examples below.
+There are some examples below.
 
 ### What will it *not* do?
 
@@ -23,7 +23,7 @@ Provide a way to manage domains using tools like `curl`, some scripting language
   
   Some domain providers may require nameserver information, but that is purely for `whois` display. You will still need to use a proper DNS tool for creating `A` or `CNAME` records.
 
-* Probably lots of other things.
+
 
 ## Progress so far
 
@@ -32,14 +32,14 @@ Provide a way to manage domains using tools like `curl`, some scripting language
   * Login with authentication token (JWT)
   * Domain availability check
   * Bulk domain availability check 
-    >check availability of domain in multiple tld endings at once
+    * check availability of domain in multiple tld endings at once
   * Create/Update/Delete contact details
   * Update registry contact info
   * Create nameserver object at registries
-    >Note: this is not the same as DNS
+    * Note: this is not the same as DNS
   * Register a domain
   * Update domain 
-    >Change contacts, nameservers, status
+    * Change contacts, nameservers, status
 
 ## Overview
 
