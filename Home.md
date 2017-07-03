@@ -6,7 +6,7 @@ This is a prototype for an API-based domain reseller platform.
 
 ### What's it for?
 
-Provide a way to manage domains using tools like `curl`, some scripting language like Perl or Python, or just as a backend for a snazzy UI written with `<JS framework of choice here>`.
+Provide a way to manage domains using tools like `curl`, scripting language like Python or Perl, or just as a backend for a fancy UI written with `<JS framework of choice here>`.
 
 ### What should it be able to do?
 
