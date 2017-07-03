@@ -60,7 +60,6 @@ There are some examples below.
 * Nginx
 * DB (mysql)
 
->Note: currently all registry interaction is with online testing environments.
 
 ### Stack
 
@@ -124,6 +123,9 @@ See [project backlog](https://github.com/heytrav/compose-drs/projects/1)
 
 ## Registries
 
+>Note: currently all registry interaction is with online testing environments.
+
+
 1. [Council of Country Code Administrators](https://cocca.org.nz/index.html) (CoCCA)
   
    * .cx, .gs, .gy, .ki, .ms, .nf, .sb
@@ -134,4 +136,4 @@ See [project backlog](https://github.com/heytrav/compose-drs/projects/1)
 
 3. CentralNic
 
-   * .bar, .host, .xyz, .wiki, .website, .college, .ink, .press, .rest
+   * .bar, .host, .xyz, .wiki, .website, .college, .ink, .press, .rest, .online, .site, .security, .love
