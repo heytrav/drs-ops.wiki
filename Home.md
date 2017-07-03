@@ -60,6 +60,8 @@ There are some examples below.
 * Nginx
 * DB (mysql)
 
+>Note: currently all registry interaction is with online testing environments.
+
 ### Stack
 
 * 4 VMs in Catalyst Cloud
