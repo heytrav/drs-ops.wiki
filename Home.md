@@ -21,7 +21,7 @@ There are some examples below.
 
 * It's not a DNS tool. 
   
-  Some domain providers may require nameserver information, but that is purely for `whois` display. You will still need to use a proper DNS tool for creating `A` or `CNAME` records.
+  Some domain providers may require nameserver information, but that is purely for `whois` display. You will still need to use something like PowerDNS for creating `A` or `CNAME` records.
 
 
 
