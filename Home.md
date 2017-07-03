@@ -34,11 +34,11 @@ There are some examples below.
   * Bulk domain availability check 
     * check availability of domain in multiple tld endings at once
   * Create/Update/Delete contact details
+    * Includes whois privacy option
   * Update registry contact info
   * Create nameserver object at registries
-    * Note: this is not the same as DNS
-  * Register a domain
-  * Update domain 
+  * Register domains
+  * Update domains
     * Change contacts, nameservers, status
 
 ## Overview
