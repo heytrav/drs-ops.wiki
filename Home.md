@@ -44,7 +44,7 @@ There are some examples below.
 ## Overview
 
 
-![Implementation Overview](https://github.com/heytrav/compose-drs/blob/master/images/domain-reg-diagram-2017-06-28.png)
+![Implementation Overview](https://github.com/heytrav/compose-drs/blob/master/images/domain-reg-diagram-2017-07-04.png)
 
 ### Microservices
 
