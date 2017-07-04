@@ -93,9 +93,10 @@ Find out whether a domain is free for registration. It is possible to get availa
 GET /v1/available/<domain.tld>/
 ```
 
-If you leave away the `.tld` the API will respond with availability for all supported endings.
+
 
 ![Check Domains](https://github.com/heytrav/compose-drs/blob/master/images/check-domain.gif)
+If you leave away the `.tld` the API will respond with availability for all supported endings.
 
 #### Register a domain
 
