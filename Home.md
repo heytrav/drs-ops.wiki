@@ -83,8 +83,30 @@ There are some examples below.
 | renew   |    |    |    | 
 | transfer   |     |      |     | 
 
+## Still TODO
+
+See [project backlog](https://github.com/heytrav/compose-drs/projects/1)
+
+## Registries
+
+These are the registries that I am currently testing with. They were chosen primarily because I was able to get free access to their _online test environments_ (OTE). I plan to add more in the future if this application does indeed go live.
+
+1. [Council of Country Code Administrators](https://cocca.org.nz/index.html) (CoCCA)
+  
+   * .cx, .gs, .gy, .ki, .ms, .nf, .sb
+
+2. NZRS
+
+   * .nz, .co.nz, .net.nz, .geek.nz
+
+3. CentralNic
+
+   * .bar, .host, .xyz, .wiki, .website, .college, .ink, .press, .rest, .online, .site, .security, .love
+
 
 ### Examples
+
+>Note: Currently this application only interacts with respective registry OTE.
 
 #### Check availability of domain(s)
 
@@ -117,24 +139,4 @@ GET /v1/domains/<somedomain.tld>/
 ```
 ![Register domain](https://github.com/heytrav/compose-drs/blob/master/images/info-domain.gif)
 
-## Still TODO
 
-See [project backlog](https://github.com/heytrav/compose-drs/projects/1)
-
-
-## Registries
-
->Note: currently all registry interaction is with online testing environments.
-
-
-1. [Council of Country Code Administrators](https://cocca.org.nz/index.html) (CoCCA)
-  
-   * .cx, .gs, .gy, .ki, .ms, .nf, .sb
-
-2. NZRS
-
-   * .nz, .co.nz, .net.nz, .geek.nz
-
-3. CentralNic
-
-   * .bar, .host, .xyz, .wiki, .website, .college, .ink, .press, .rest, .online, .site, .security, .love
